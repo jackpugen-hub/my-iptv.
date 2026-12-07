@@ -5,3 +5,13 @@ https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
 
 #EXTINF:-1 group-title="Movies",Sintel
 https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+
+#EXTINF:-1 group-title="Horror",Nosferatu (1922)
+https://commons.wikimedia.org/wiki/Special:FilePath/Nosferatu_(1922%2C_English_titles_1947).webm
+
+#EXTINF:-1 group-title="Horror",The Cabinet of Dr. Caligari (1920)
+https://commons.wikimedia.org/wiki/Special:FilePath/The_Cabinet_of_Dr._Caligari.webm
+
+#EXTINF:-1 group-title="Horror",Sprite Fright (2021) — Blender Studio, CC BY 4.0
+https://commons.wikimedia.org/wiki/Special:FilePath/Sprite_Fright_-_Open_Movie_by_Blender_Studio.webm
+# Sprite Fright: Blender Studio, https://studio.blender.org/projects/sprite-fright/pages/about/ ; https://creativecommons.org/licenses/by/4.0/ ; unmodified source.
